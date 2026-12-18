@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3b5bdb">
+  <meta name="description" content="Aplikasi keuangan PAUD: tagihan, pembayaran, dan verifikasi bukti transfer.">
+  <title>Keuangan PAUD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5bdb'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <noscript>Aplikasi ini membutuhkan JavaScript. Aktifkan JavaScript di peramban Anda.</noscript>
+
+  <!-- Konten utama dirender oleh app.js -->
+  <div id="app"></div>
+
+  <!-- Modal (ui.js) dan notifikasi toast -->
+  <div id="modal-root"></div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <!-- Urutan penting: UI dan Store dulu, lalu Admin dan Parent, terakhir App -->
+  <script src="ui.js"></script>
+  <script src="store.js"></script>
+  <script src="admin.js"></script>
+  <script src="parent.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
